@@ -172,6 +172,9 @@ footer img{height:84px;background:#fff;border-radius:12px;padding:6px}
         <a class="btn" href="https://github.com/csiro-funml/CaPE">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
           Get the code</a>
+        <a class="btn" href="https://github.com/csiro-funml/cape_app">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          Get the app</a>
         <a class="btn" href="#cite">Cite</a>
       </div>
     </div>
@@ -320,9 +323,14 @@ python experiments/run_sachs_hitl.py</code></pre>
 <section id="app">
   <div class="wrap">
     <div class="prose">
-      <h2>The CaPE app <span class="badge">Available to collaborators</span></h2>
+      <h2>The CaPE app <span class="badge">Open source</span></h2>
       <p style="margin-top:16px">We have built an interactive app on top of the CaPE algorithm for running elicitation sessions with domain experts. This walkthrough shows how an expert uses it: reading the diagram, answering CaPE’s questions, seeing what each answer changed, reviewing any link themselves, ruling out a direction they are sure about, and finishing with the learned graph. It is demonstrated with the Millennium Cohort Study: 13 measures for around 9,000 children, from 9 months to age 17.</p>
-      <p>The app is currently available to our collaborators only. If you would like to use it on your own causal question, get in touch at <a href="mailto:edwin.bonilla@csiro.au">edwin.bonilla@csiro.au</a>.</p>
+      <p>The app is open source under the Apache 2.0 licence. Get it on GitHub at <a href="https://github.com/csiro-funml/cape_app" style="white-space:nowrap">csiro-funml/cape_app</a>, whose README explains how to install and run it.</p>
+      <div class="actions">
+        <a class="btn" href="https://github.com/csiro-funml/cape_app">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          Get the app</a>
+      </div>
     </div>
     <div class="video-frame">
       <video id="howto-video" controls preload="metadata" poster="assets/cape_how_to_use_poster.jpg" data-stop-before="0.8" data-ease-out="0">
@@ -360,7 +368,7 @@ python experiments/run_sachs_hitl.py</code></pre>
     <div>
       <p style="margin:0 0 6px">CaPE: Causal Preference Elicitation. Bonilla, Zhao and Steinberg, ICML 2026.</p>
       <p style="margin:0 0 6px">Questions about the paper or code? <a href="https://github.com/csiro-funml/CaPE/issues">Open an issue on GitHub</a> or email <a href="mailto:edwin.bonilla@csiro.au">edwin.bonilla@csiro.au</a>.</p>
-      <p style="margin:0">Interested in using the CaPE app? Email <a href="mailto:edwin.bonilla@csiro.au">edwin.bonilla@csiro.au</a>.</p>
+      <p style="margin:0">Questions about the CaPE app? <a href="https://github.com/csiro-funml/cape_app/issues">Open an issue on its GitHub page</a> or email <a href="mailto:edwin.bonilla@csiro.au">edwin.bonilla@csiro.au</a>.</p>
     </div>
     <img src="assets/cape_logo.svg" alt="CaPE logo">
   </div>
